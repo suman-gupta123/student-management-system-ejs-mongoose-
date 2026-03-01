@@ -1,0 +1,65 @@
+<%- include('base/header') %>
+
+<div class="container mt-4">
+
+  <div class="alert alert-primary text-center">
+    <h3>Update Student Record</h3>
+  </div>
+
+  <form action="/update/<%= record._id %>" method="POST">
+
+    <!-- Name -->
+    <div class="mb-3">
+      <label class="form-label">Name</label>
+      <input 
+        type="text" 
+        name="name" 
+        class="form-control" 
+        value="<%= record.name %>" 
+        required>
+    </div>
+
+    <!-- Email -->
+    <div class="mb-3">
+      <label class="form-label">Email</label>
+      <input 
+        type="email" 
+        name="email" 
+        class="form-control" 
+        value="<%= record.email %>" 
+        required>
+    </div>
+
+    <!-- City -->
+    <div class="mb-3">
+      <label class="form-label">City</label>
+      <input 
+        type="text" 
+        name="city" 
+        class="form-control" 
+        value="<%= record.city %>" 
+        required>
+    </div>
+
+    <!-- Contact -->
+    <div class="mb-3">
+      <label class="form-label">Contact</label>
+      <input 
+        type="text" 
+        name="contact" 
+        class="form-control" 
+        value="<%= record.contact %>" 
+        required>
+    </div>
+
+    <div class="text-center">
+      <button type="submit" class="btn btn-success">
+        Update
+      </button>
+    </div>
+
+  </form>
+
+</div>
+
+<%- include('base/footer') %>

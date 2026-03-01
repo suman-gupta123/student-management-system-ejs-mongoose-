@@ -1,0 +1,38 @@
+<%- include('base/header') %>
+
+<div class="alert alert-primary">
+  <h3>Add New Student Record</h3>
+</div>
+
+<div class="container mt-4">
+  <form action="/new_record" method="POST">
+    
+    <!-- Name -->
+    <div class="mb-3">
+      <label for="name" class="form-label">Name</label>
+      <input type="text" name="name" id="name" class="form-control" placeholder="Enter student name" required>
+    </div>
+
+    <!-- Email -->
+    <div class="mb-3">
+      <label for="email" class="form-label">Email</label>
+      <input type="email" name="email" id="email" class="form-control" placeholder="Enter email" required>
+    </div>
+
+    <!-- City -->
+    <div class="mb-3">
+      <label for="city" class="form-label">City</label>
+      <input type="text" name="city" id="city" class="form-control" placeholder="Enter city" required>
+    </div>
+
+    <!-- Contact -->
+    <div class="mb-3">
+      <label for="contact" class="form-label">Contact</label>
+      <input type="text" name="contact" id="contact" class="form-control" placeholder="Enter contact number" required>
+    </div>
+
+    <button type="submit" class="btn btn-primary">Submit</button>
+  </form>
+</div>
+
+<%- include('base/footer') %>
